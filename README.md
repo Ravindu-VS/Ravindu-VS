@@ -1,331 +1,199 @@
 <div align="center">
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                    ANIMATED HEADER BANNER                      -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1220,45:0E7490,100:7C3AED&text=Ravindu%20Vinusha%20Sahan&fontColor=FFFFFF&fontSize=50&fontAlignY=36&desc=AI%20%2F%20ML%20%20%C2%B7%20%20Edge%20AI%20%2B%20IoT%20%20%C2%B7%20%20Full-Stack%20Engineer&descAlignY=57&descSize=19&animation=fadeIn" width="100%" alt="Ravindu Vinusha Sahan"/>
 
-<h1 align="center">Ravindu Sahan</h1>
-<p align="center">AI & ML Engineer | Edge Intelligence | AI Robotics</p>
+<a href="https://github.com/Ravindu-VS"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=I+build+AI+that+leaves+the+notebook.;Sensors+%E2%86%92+models+%E2%86%92+APIs+%E2%86%92+dashboards+people+use.;Edge+AI+on+ESP32-S3+%2B+Raspberry+Pi.;Production+web+apps+for+real+clients." alt="Typing intro"/></a>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                     TYPING ANIMATION                           -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<p>
+  <a href="https://www.linkedin.com/in/ravindu-vinusha-sahan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://ravindu-vs.github.io/ravinduvinusha.github.io/"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=for-the-badge&logo=googlechrome&logoColor=22D3EE" alt="Portfolio"/></a>
+  <a href="mailto:ravinduvinushasahan@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://financeflow-eight-dun.vercel.app"><img src="https://img.shields.io/badge/Live%20demo-FinanceFlow-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Live demo"/></a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1200&color=00D9FF&center=true&vCenter=true&width=720&lines=Building+Production-Grade+AI+Systems;LLMs+%7C+RAG+Pipelines+%7C+NLP+%7C+Computer+Vision;Edge+AI+%7C+TinyML+%7C+ESP32+%7C+Raspberry+Pi;ROS+2+%7C+Autonomous+Robotics+%7C+Firmware;9+End-to-End+AI%2FML+Projects+Shipped;Open+to+AI+%26+ML+Internships&v=3" alt="Typing SVG"/>
+<img src="https://img.shields.io/badge/Open%20to-Full--time%20AI%2FML%20%26%20Software%20Engineering%20roles-22C55E?style=flat-square" alt="Open to work"/>
+<img src="https://img.shields.io/badge/KDU%20IRC%202026-Research%20paper%20accepted-7C3AED?style=flat-square" alt="IRC 2026"/>
+<img src="https://img.shields.io/badge/Location-Sri%20Lanka%20%C2%B7%20Remote%20or%20on--site-F59E0B?style=flat-square" alt="Location"/>
 
-<br/><br/>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                      VISITOR COUNTER                           -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<img src="https://komarev.com/ghpvc/?username=Ravindu-VS&color=00D9FF&style=flat-square&label=Profile+Views" alt="Profile Views"/>
-
-<br/><br/>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                       SOCIAL BADGES                            -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vinusha-rathnayaka)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00D9FF)](https://ravindu-vs.github.io/ravinduvinusha.github.io/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ravinduvinushasahan@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ravindu-VS)
+</div>
 
 <br/>
 
-![Open to Internships](https://img.shields.io/badge/🟢%20Open%20To-AI%20%26%20ML%20Internships-00D9FF?style=flat-square&labelColor=0D1117)
-![Conference Paper](https://img.shields.io/badge/📄%20KDU%20IRC%202026-Conference%20Paper%20Submitted-7209B7?style=flat-square&labelColor=0D1117)
-![Projects](https://img.shields.io/badge/🔬%20AI%2FML%20Projects-9%20Shipped-06D6A0?style=flat-square&labelColor=0D1117)
+## 👋 About me
 
-</div>
+I'm a **Computer Engineer** (BSc Hons, KDU) who builds complete systems: the sensor board, the model, the API and the dashboard someone actually uses every day.
 
----
+- 🏭 **Engineering trainee at Variosystems** (electronics manufacturing): building live production dashboards and automating factory reporting from SAP and FactoryLogix data.
+- 🏢 Built **WorkForceX**, the workforce and payroll system for KK & SONS Architectural Services.
+- 🔬 Final-year research on **edge-AI energy management** for smart buildings, accepted at **KDU IRC 2026**.
+- 🧠 Comfortable across the stack: PyTorch and scikit-learn, local LLMs and RAG, ESP32 firmware, React/Next.js, FastAPI, Flask and ASP.NET Core.
+- 🎯 **Looking for:** full-time roles in AI/ML engineering, edge AI / IoT, or full-stack development.
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                      WHO AM I — CODE STYLE                     -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<br/>
 
-<div align="center">
+## 🏆 Flagship: Edge-AI Smart Building (Final Year Project)
 
-## 🧠 `$ whoami`
+<a href="https://github.com/Ravindu-VS/smartbuilding-FYP"><img src="https://raw.githubusercontent.com/Ravindu-VS/smartbuilding-FYP/main/docs/wiring/room101-final-hero.png" width="100%" alt="Room 101 demo model: ESP32-S3 controller, Raspberry Pi edge computer and live digital twin"/></a>
 
-</div>
+A five-floor, 26-room building where **Room 101 is real hardware** and the other 25 rooms run in a **physics-based digital twin**. An ESP32-S3 node reads six sensors and switches the room's fan and lights. A Raspberry Pi 4B "edge brain" fuses motion and CO₂ data to estimate occupancy, chooses lighting and cooling with a multi-objective optimiser or a PPO policy behind a safety layer, keeps retraining while it runs, and streams everything to a Next.js dashboard with a 3D twin.
 
-```python
-class RavinduVinusha:
-    def __init__(self):
-        self.name        = "Ravindu Vinusha"
-        self.role        = ["AI & ML Engineer", "Edge Intelligence Developer", "AI Robotics Builder"]
-        self.education   = [
-                             "BSc (Hons) Computer Engineering  →  KDU (Final Year)",
-                             "BSc Applied Sciences             →  University of Sri Jayewardenepura"
-                           ]
-        self.fyp         = "Edge AI-Based Energy Management & Optimization for Smart Buildings"
-        self.paper       = "KDU IRC 2026 — Conference Paper Submitted ✅"
-        self.projects    = 9        # End-to-end AI/ML systems shipped
-        self.domains     = ["AI & ML Engineering", "AIoT & Embedded Systems", "AI Robotics"]
-        self.location    = "Sri Lanka 🇱🇰"
-        self.status      = "🟢 Actively seeking AI & ML Internships"
+| What was measured | Result |
+|---|---|
+| Occupancy model (Random Forest) on a week it never saw | **98.9 % accuracy** · F1 0.973 · AUC 0.997 |
+| Live controller vs. fixed schedule (7-day simulation, 3 seeds) | **8.5 % less energy**, comfort violations cut from 21.7 % to 13.0 % |
+| PPO v2 reinforcement-learning policy (same simulation) | **11.3 % less energy**, comfort violations 5.2 % |
+| Device links | MQTT over Wi-Fi **and** Bluetooth LE, de-duplicated by message id |
 
-    def current_focus(self):
-        return {
-            "building"  : "LSTM + PPO-RL + Random Forest on ESP32 & Raspberry Pi",
-            "exploring" : "LLM Agents · RAG Pipelines · TinyML · MLOps",
-            "shipping"  : "Production AI systems — not just notebooks"
-        }
+<p>
+  <img src="https://img.shields.io/badge/ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32-S3"/>
+  <img src="https://img.shields.io/badge/Raspberry%20Pi%204B-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi"/>
+  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/PPO%20(Stable--Baselines3)-111827?style=flat-square" alt="PPO"/>
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/>
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow"/>
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"/>
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"/>
+</p>
 
-    def philosophy(self):
-        print("I don't just train models. I deploy them where it counts — on the edge.")
-```
+<br/>
 
-## 📄 Professional Summary
-
-Computer Engineering undergraduate specializing in applied machine learning, natural language processing, embedded AI, and robotics.
-I build end-to-end systems spanning local LLM apps, RAG pipelines, computer vision, reinforcement learning, and edge inference on ESP32 and Raspberry Pi.
-My current focus is on scalable model training, autonomous perception, and deployable AI systems that run reliably in real-world environments.
-
-## 🎓 Education
-
-- General Sir John Kotelawala Defence University, BSc (Hons) in Computer Engineering, Jan 2023 – Aug 2027
-- Badulla Central College, GCE Advanced Level - Physical Science Stream (BBC), 2020 – 2021
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                     WHAT I BUILD — DOMAINS                     -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-## 🚀 What I Build
+## 🚀 Featured projects
 
 <table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>🤖 AI & ML Engineering</h3>
-      <p>LLMs · RAG Pipelines · NLP<br/>Computer Vision · Deep Learning<br/>Reinforcement Learning · MLOps<br/>PyTorch · Scikit-learn · OLLAMA</p>
-      <img src="https://img.shields.io/badge/7_Shipped_ML_Models-00D9FF?style=flat-square&labelColor=0D1117"/>
-    </td>
-    <td align="center" width="33%">
-      <h3>⚡ Edge AI & AIoT</h3>
-      <p>TinyML · ESP32 · Raspberry Pi<br/>Sensor Fusion · Edge Deployment<br/>LSTM on Constrained Hardware<br/>Smart Building Intelligence</p>
-      <img src="https://img.shields.io/badge/FYP_—_KDU_IRC_2026-7209B7?style=flat-square&labelColor=0D1117"/>
-    </td>
-    <td align="center" width="33%">
-      <h3>🦾 AI Robotics</h3>
-      <p>ROS 2 · Autonomous Navigation<br/>ESP32 C++ Firmware<br/>Motor Control · SLAM<br/>Sensor Integration</p>
-      <img src="https://img.shields.io/badge/CleanBot_X8_&_Chess_Tutor-06D6A0?style=flat-square&labelColor=0D1117"/>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💰 [FinanceFlow](https://github.com/Ravindu-VS/financeflow)
+**AI-powered personal finance app** · [Live demo ↗](https://financeflow-eight-dun.vercel.app)
+
+React + TypeScript PWA on Firebase, with a FastAPI AI layer and a Gemini-powered RAG advisor. Sinhala voice input, on-device receipt OCR, and a privacy mode that keeps data on the device with **AES-256-GCM encrypted backups**.
+
+`React` `TypeScript` `Firebase` `FastAPI` `RAG` `Supabase`
+
+</td>
+<td width="50%" valign="top">
+
+### 🏢 [WorkForceX](https://github.com/Ravindu-VS/employeemanagementsystem)
+**Workforce management for a real construction firm**
+
+Built for KK & SONS Architectural Services: workforce records, payroll, an HR assistant that answers with sources, AI-ranked recruitment, and a mobile view made for use on site.
+
+`Next.js` `TypeScript` `Firebase` `PWA` `LLM`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔇 [Noise Removal Studio](https://github.com/Ravindu-VS/ai-noise-remover)
+**Local AI denoising for images, audio and video**
+
+SCUNet, DRUNet, FFDNet, GTCRN and DTLN running on ONNX Runtime (CPU, DirectML or CUDA). Web UI with before/after views, a REST API and a CLI, plus tests that measure real quality gains.
+
+`Python` `ONNX Runtime` `Deep Learning` `OpenCV` `FFmpeg`
+
+</td>
+<td width="50%" valign="top">
+
+### 🏭 [PROMCO 2.0](https://github.com/Ravindu-VS/Promco-2.0-Midas-Safety)
+**Maintenance platform for Midas Safety**
+
+Machine registry, fault reporting, maintenance scheduling, role-based access with JWT, notifications and one-click daily PDF reports for a manufacturing floor.
+
+`React` `Material UI` `ASP.NET Core` `C#` `SQL Server`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📝 [Sinhala Answer Scorer](https://github.com/Ravindu-VS/sinhalaanswerescorer)
+**Offline, explainable grading of Sinhala answers**
+
+Llama 3 on Ollama, a ChromaDB RAG pipeline with multilingual embeddings, an OWL ontology and a five-agent workflow that gives per-criterion marks with written reasons.
+
+`Ollama` `RAG` `ChromaDB` `OWL` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+### 💬 [Offline Sinhala Chatbot](https://github.com/Ravindu-VS/sinhalachatbot)
+**A Sinhala assistant that never needs the internet**
+
+Local LLMs through Ollama with a Streamlit UI, guards against wrong-script output, multi-session memory and per-reply timing.
+
+`Ollama` `LLMs` `NLP` `Streamlit` `Python`
+
+</td>
+</tr>
 </table>
 
-</div>
+<sub>Also built: <a href="https://github.com/Ravindu-VS/bookstore_mas">multi-agent bookstore simulation</a> (Mesa + Owlready2) · <a href="https://github.com/Ravindu-VS/ai-attendence-system">face-recognition attendance</a> · <a href="https://github.com/Ravindu-VS/rever-cleaner-robot">river-cleaning robot</a> (Arduino, C++) · <a href="https://github.com/Ravindu-VS/Inventory-Management-System">inventory system</a> (JavaFX + MongoDB) · <a href="https://github.com/Ravindu-VS/ravinduvinusha.github.io">portfolio site</a> (React + Framer Motion)</sub>
 
----
+<br/><br/>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                        TECH STACK                              -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+## 🧰 Tech stack
 
-<div align="center">
+**AI & machine learning**<br/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv&theme=dark" alt="AI and ML"/>
+<br/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square" alt="ChromaDB"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime"/>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
 
-## 🛠️ Tech Stack
+**Edge AI, IoT & hardware**<br/>
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,cpp,c&theme=dark" alt="Embedded"/>
+<br/>
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"/>
+<img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT"/>
+<img src="https://img.shields.io/badge/Verilog%20%2F%20VHDL-1F2937?style=flat-square" alt="Verilog and VHDL"/>
+<img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white" alt="KiCad"/>
 
-### 🧠 AI & ML Core
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,flask&perline=6&theme=dark&v=3"/>
+**Full-stack & backend**<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,materialui,threejs,fastapi,flask,cs,dotnet,java,firebase&theme=dark" alt="Full stack"/>
 
-### ⚡ Edge AI & Embedded Systems
-<img src="https://skillicons.dev/icons?i=cpp,arduino,raspberrypi,linux,cmake,bash&perline=6&theme=dark&v=3"/>
+**Data, DevOps & tools**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb,sqlite,docker,prometheus,grafana,githubactions,vercel,git,linux&theme=dark" alt="Data and DevOps"/>
 
-### 🌐 Full Stack (Supporting)
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,typescript,js,mysql&perline=6&theme=dark&v=3"/>
+<br/>
 
-### 🔧 Tools & Infrastructure
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,figma,aws&perline=6&theme=dark&v=3"/>
+## 🎓 Experience & education
 
-</div>
+| | |
+|---|---|
+| 🏭 **Variosystems** · In-plant Engineering Trainee, EMS Secondary Operations | Aug 2026 – present |
+| 🎓 **General Sir John Kotelawala Defence University** · BSc (Hons) Computer Engineering | 2023 – 2027 · coursework complete |
+| 📄 **KDU IRC 2026** · *Design and Implementation of an Edge Intelligence Based Energy Management and Optimization System for Smart Buildings* | Accepted, poster presentation |
 
----
+<br/>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                    9 AI/ML PROJECT SHOWCASE                    -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-## 🔬 9 End-to-End AI/ML Projects
-
-</div>
-
-| # | Project | Domain | Core Tech Stack | Status |
-|:---:|:---|:---:|:---|:---:|
-| 🏆 | **Edge AI Smart Building System** *(FYP)* | Edge AI · IoT · RL | `LSTM` `PPO-RL` `Random Forest` `ESP32` `Raspberry Pi` `Flask` `Next.js` | 🟢 Active |
-| 🎯 | **EasyGO Bus Occupancy Counter** | Computer Vision | `YOLOv5` `OpenCV` `Real-Time Detection` | ✅ Done |
-| 📝 | **Sinhala RAG Essay Scorer** | NLP · RAG · Knowledge Graph | `ChromaDB` `LangChain` `OWL Ontology` `Pellet Reasoner` | ✅ Done |
-| 💬 | **Offline Sinhala NLP Chatbot** | LLMs · NLP | `OLLAMA` `Streamlit` `gemma3:4b` `llama3` `SinLlama` | ✅ Done |
-| 🤖 | **CleanBot X8 Autonomous Robot** | Robotics · Embedded | `ESP32` `ROS 2` `C++ Firmware` `Autonomous Nav` | ✅ Done |
-| 👁️ | **AI Face Recognition Attendance** | Computer Vision · AI | `Deep Learning` `Face Recognition` `Attendance Pipeline` | ✅ Done |
-| 🔇 | **U-Net++ Multimedia Noise Removal** | Deep Learning | `U-Net++` `Signal Processing` `Multimedia AI` | ✅ Done |
-| ♟️ | **AI Robotic Chess Tutor** | AI · Robotics | `AI Engine` `Robot Integration` `Game AI` | ✅ Done |
-| 📚 | **Multi-Agent Bookstore Simulation** | AI Agents | `Mesa Framework` `Multi-Agent Systems` `Emergent Behavior` | ✅ Done |
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                       GITHUB STATS                             -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+## 📈 GitHub activity
 
 <div align="center">
-
-## 📊 GitHub Intelligence
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>📈 Stats Snapshot</h3>
-      <p><strong>Total Contributions:</strong> 142</p>
-      <p><strong>Current Streak:</strong> 2</p>
-      <p><strong>Longest Streak:</strong> 3</p>
-      <p><strong>Tracked Range:</strong> Jan 24, 2023 - Present</p>
-    </td>
-    <td align="center" width="33%">
-      <h3>🔥 Current Focus</h3>
-      <p>Building production AI systems</p>
-      <p>LLMs · RAG · NLP · Computer Vision</p>
-      <p>Edge AI · TinyML · ESP32 · Raspberry Pi</p>
-      <p>ROS 2 · Autonomous Robotics · Firmware</p>
-    </td>
-    <td align="center" width="33%">
-      <h3>💻 Top Languages</h3>
-      <p>Python · C++ · TypeScript</p>
-      <p>JavaScript · Bash</p>
-      <p>FastAPI · PyTorch · Next.js</p>
-      <p>Scikit-learn · OpenCV · Docker</p>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                      GITHUB TROPHIES                           -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-## 🏆 Trophies
-
-<table>
-  <tr>
-    <td align="center">🏆 9 end-to-end AI/ML projects</td>
-    <td align="center">📄 KDU IRC 2026 paper submitted</td>
-    <td align="center">🟢 Open to AI & ML internships</td>
-  </tr>
-</table>
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                      ACTIVITY GRAPH                            -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-## 📈 Contribution Activity
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ravindu-VS&theme=react-dark&hide_border=true&area=true&color=00D9FF&line=7209B7&point=FFFFFF&area_color=7209B7"/>
-
-</div>
-
----
-
-## 🧩 Animated Setup
-
-Two animated sections need a one-time GitHub Actions setup before they render automatically:
-
-1. Snake animation: add [`.github/workflows/snake.yml`](.github/workflows/snake.yml) and run the workflow once to generate the SVGs in the `output` branch.
-2. 3D contribution calendar: set up the action from [github.com/yoshi389111/github-profile-3d-contrib](https://github.com/yoshi389111/github-profile-3d-contrib) and run it once to generate `profile-3d-contrib/profile-night-rainbow.svg`.
-
-If the snake workflow returns a 403, add a repository secret named `GH_PAT` with write access and rerun it.
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--       SNAKE ANIMATION — SETUP REQUIRED (see note below)        -->
-<!--  1. Create .github/workflows/snake.yml in this repo            -->
-<!--  2. Use action: Platane/snk@v3                                  -->
-<!--  3. Push and run the Action once — it generates the SVG         -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
+<img src="https://raw.githubusercontent.com/Ravindu-VS/Ravindu-VS/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution calendar"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ravindu-VS/Ravindu-VS/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ravindu-VS/Ravindu-VS/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Ravindu-VS/Ravindu-VS/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Ravindu-VS/Ravindu-VS/output/github-contribution-grid-snake-dark.svg" width="100%">
 </picture>
-
 </div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                    3D CONTRIBUTION CALENDAR                    -->
-<!--  SETUP REQUIRED: github.com/yoshi389111/github-profile-3d-contrib -->
-<!--  Action generates SVG at: profile-3d-contrib/profile-night-rainbow.svg -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Ravindu-VS/Ravindu-VS/main/profile-3d-contrib/profile-night-rainbow.svg" width="95%" alt="3D Contribution Calendar"/>
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                     SIGNATURE QUOTE                            -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" width="70%"/>
-
-</div>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                      CONNECT SECTION                           -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-## 🌐 Let's Connect
-
-*AI & Machine Learning Engineering Intern based in Moratuwa, Sri Lanka, open to internships in ML, computer vision, NLP, embedded AI, and robotics.*
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vinusha_Rathnayaka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vinusha-rathnayaka)
-[![GitHub](https://img.shields.io/badge/GitHub-Ravindu--VS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ravindu-VS)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Open_Website-000000?style=for-the-badge&logo=vercel&logoColor=00D9FF)](https://ravindu-vs.github.io/ravinduvinusha.github.io/)
-[![Email](https://img.shields.io/badge/Email-ravinduvinushasahan%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ravinduvinushasahan@gmail.com)
-[![Phone](https://img.shields.io/badge/Phone-%2B94%2070%20315%206060-00D9FF?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+94703156060)
+<div align="center">
 
-<br/>
+### 🤝 Let's build something
 
-**Moratuwa, Sri Lanka · Open to Remote & On-Site Opportunities**
+I'm happiest on problems where software meets the physical world: factories, buildings, devices and the people who use them.<br/>
+If that sounds like your team, **[message me on LinkedIn](https://www.linkedin.com/in/ravindu-vinusha-sahan)** or **[email me](mailto:ravinduvinushasahan@gmail.com)**.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7C3AED,55:0E7490,100:0B1220" width="100%" alt=""/>
 
 </div>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                     ANIMATED FOOTER                            -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,25:7209B7,75:00B4D8,100:0D1117&height=130&section=footer"/>
